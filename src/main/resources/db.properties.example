@@ -1,0 +1,9 @@
+# Copy this file to db.local.properties (ignored by Git) if your local
+# WampServer / MySQL uses a different port, username, or password.
+
+db.host=localhost
+db.port=3306
+db.name=online_shopping_db
+db.user=root
+db.password=
+db.params=useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Africa/Addis_Ababa

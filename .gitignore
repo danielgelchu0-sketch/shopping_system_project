@@ -1,0 +1,24 @@
+# Maven build output
+target/
+*.class
+*.jar
+*.war
+
+# Local database credentials override (each developer can keep their own)
+src/main/resources/db.local.properties
+
+# Runtime uploaded product images (keep placeholder and bundled seed images)
+images/*
+!images/.gitkeep
+!images/seed_*.jpg
+!images/seed_*.png
+
+# Generated receipts / exports
+exports/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+*.iml

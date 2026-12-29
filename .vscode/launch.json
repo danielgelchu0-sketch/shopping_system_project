@@ -1,0 +1,19 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "com.shopping.Main",
+            "projectName": "com.shopping-online-shopping-system"
+        },
+        {
+            "type": "java",
+            "name": "Run Online Shopping System",
+            "request": "launch",
+            "mainClass": "com.shopping.Main",
+            "projectName": "online-shopping-system"
+        }
+    ]
+}
